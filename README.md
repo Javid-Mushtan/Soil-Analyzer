@@ -328,8 +328,8 @@ The detection pipeline uses a 3-layer filtering approach (YOLO → confidence �
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Project link: [smart-pedestrian-traffic-light](https://github.com/yourusername/smart-pedestrian-traffic-light)
+- GitHub: [@Javid-Mushtan](https://github.com/Javid-Mushtan)
+- Project link: [smart-pedestrian-traffic-light](https://github.com/Javid-Mushtan/smart-pedestrian-traffic-light)
 
 ---
 
